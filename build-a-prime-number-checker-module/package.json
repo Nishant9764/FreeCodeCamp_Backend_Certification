@@ -1,0 +1,16 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "This package checks wether the nymber is prime or not",
+  "keywords": [
+    "prime",
+    "checker"
+  ],
+  "license": "MIT",
+  "author": "ABC",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "index.test.js"
+  }
+}
